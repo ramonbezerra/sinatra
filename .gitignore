@@ -133,6 +133,9 @@ __pypackages__/
 celerybeat-schedule*
 celerybeat.pid
 
+# SQLite
+*.db
+
 # Redis
 *.rdb
 *.aof
